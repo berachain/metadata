@@ -1429,6 +1429,15 @@
       "extensions": {
         "coingeckoId": "compute-r"
       }
+    },
+    {
+      "chainId": 80094,
+      "address": "0x05D09346f79cAe46196c3BbFF0D901d43cbADa55",
+      "symbol": "PUNZI-BERA",
+      "name": "PUNZI",
+      "logoURI": "https://imagedelivery.net/qNj7Q3MCke89zoKzav7eDQ/tokens/0x05d09346f79cae46196c3bbff0d901d43cbada55.png/public",
+      "decimals": 18,
+      "tags": []
     }
   ]
 }
